@@ -1,0 +1,37 @@
+{
+  "embed_dim": 400,
+  "max_len": 100,
+  "conv_filters": 64,
+  "rnn_units": 64,
+  "dropout": 0.5,
+  "vocab_size": 21612,
+  "epochs_run": 5,
+  "train_seconds": 95.6,
+  "history": [
+    {
+      "epoch": 1,
+      "val_loss": 0.310472407579422,
+      "val_acc": 0.8565
+    },
+    {
+      "epoch": 2,
+      "val_loss": 0.27302505111694336,
+      "val_acc": 0.887
+    },
+    {
+      "epoch": 3,
+      "val_loss": 0.2993417813777924,
+      "val_acc": 0.85625
+    },
+    {
+      "epoch": 4,
+      "val_loss": 0.2980946478843689,
+      "val_acc": 0.87825
+    },
+    {
+      "epoch": 5,
+      "val_loss": 0.2917470388412476,
+      "val_acc": 0.86225
+    }
+  ]
+}

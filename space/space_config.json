@@ -1,0 +1,4 @@
+{
+  "model_b": "nazjan/sentiment-model-b-roberta-xgboost",
+  "model_c": "nazjan/sentiment-model-c-cnn-rnn"
+}

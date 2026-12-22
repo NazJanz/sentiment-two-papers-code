@@ -1,0 +1,10 @@
+data/Amazon Fine Food Reviews.csv
+data/Reviews.csv
+data/database.sqlite
+data/train.csv
+data/test.csv
+*.npy
+*.pt
+*.pkl
+.env
+__pycache__/

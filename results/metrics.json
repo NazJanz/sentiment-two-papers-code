@@ -1,0 +1,57 @@
+{
+  "model_b": {
+    "accuracy": 0.929,
+    "precision": 0.9627314541809175,
+    "recall": 0.9539558256398271,
+    "f1": 0.9583235501291383,
+    "macro_f1": 0.8593911947676731,
+    "negative_f1": 0.7604588394062078,
+    "confusion_matrix": [
+      [
+        1127,
+        316
+      ],
+      [
+        394,
+        8163
+      ]
+    ],
+    "ms_per_review_mean": 147.92023999999998,
+    "ms_per_review_median": 149.39499999999998,
+    "size_mb_classifier_only": 2.351945,
+    "size_mb": 500.934473
+  },
+  "model_c": {
+    "accuracy": 0.8899,
+    "precision": 0.9094003953437294,
+    "recall": 0.9677457052705387,
+    "f1": 0.9376663081016815,
+    "macro_f1": 0.7332747458351796,
+    "negative_f1": 0.5288831835686778,
+    "confusion_matrix": [
+      [
+        618,
+        825
+      ],
+      [
+        276,
+        8281
+      ]
+    ],
+    "ms_per_review_mean": 1.8924,
+    "ms_per_review_median": 1.83,
+    "size_mb": 35.098322
+  },
+  "paper_claims": {
+    "model_b_accuracy": 0.9329,
+    "model_c_accuracy_no_feature_selection": 0.7428,
+    "model_c_accuracy_with_BCA": 0.9791,
+    "note": "Papers used the full 568k reviews; we use a 50,000-review stratified sample (seed 42)."
+  },
+  "difference_vs_paper": {
+    "model_b": -0.0038999999999999035,
+    "model_c_vs_no_BCA": 0.1471,
+    "model_c_vs_BCA": -0.08919999999999995
+  },
+  "test_size": 10000
+}

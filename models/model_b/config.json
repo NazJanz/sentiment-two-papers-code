@@ -1,0 +1,8 @@
+{
+  "encoder": "roberta-base",
+  "pooling": "mean",
+  "max_length": 128,
+  "scale_pos_weight": 0.1686680106348789,
+  "best_iteration": 359,
+  "xgb_train_seconds": 100.8
+}
